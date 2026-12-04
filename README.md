@@ -62,7 +62,8 @@ Al juntar los seis proyectos nos encontramos con algunos detalles que hubo que r
 ## Conclusión
 
 Este proyecto junta todo lo que vimos en la materia, desde estructuras lineales como pilas, colas y listas hasta estructuras no lineales como árboles y grafos. Al separar la lógica de la interfaz pudimos respetar los códigos que cada quien entregó y al mismo tiempo mostrar cada estructura de forma visual: se puede ver cómo crece una pila, cómo avanza una cola, cómo se acomoda un árbol y por dónde pasa la ruta más corta en un grafo. Esto hace más fácil explicar cada proyecto y entender por qué cada estructura sirve para el problema que resuelve.
-
+Link del pdf
+https://drive.google.com/file/d/1oGGkK34kWDyBJet8RuBjcH_0o3WVTGrN/view?usp=sharing
 ## Fuentes
 
 - Python Software Foundation. *tkinter — Python interface to Tcl/Tk*. https://docs.python.org/3/library/tkinter.html
